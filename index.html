@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>AnyMotion</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; background: #111; color: #eee;
+    font-family: sans-serif; overflow: hidden; touch-action: none; }
+  #app { display: flex; flex-direction: column; height: 100%; }
+  #topbar { height: 44px; display: flex; align-items: center;
+    padding: 0 12px; background: #1c1c1e; font-weight: bold; }
+  #stage { flex: 1; display: flex; align-items: center;
+    justify-content: center; background: #000; min-height: 0; }
+  canvas { max-width: 100%; max-height: 100%; background: #222; }
+</style>
+</head>
+<body>
+<div id="app">
+  <div id="topbar">AnyMotion</div>
+  <div id="stage"><canvas id="canvas"></canvas></div>
+</div>
+<script src="engine/layer.js"></script>
+<script src="engine/keyframe.js"></script>
+<script src="engine/project.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
